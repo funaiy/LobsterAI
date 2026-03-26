@@ -1,0 +1,25 @@
+src/main/main.ts
+  db994bb7024b3235 1,1809-1816,1818-1820,1822-1828,1832-1852,1856-1857
+src/main/authTokenStorage.test.ts
+  db994bb7024b3235 1-159
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.19",
+  "base_commit_sha": "28e6e6654a3aa4decae7f75549b6b48f3e90ec15",
+  "prompts": {
+    "db994bb7024b3235": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "292cba4f-4e29-456a-9e63-45b638de9c2e",
+        "model": "claude-sonnet-4-6"
+      },
+      "human_author": "hzzhuxiafeng <hzzhuxiafeng@corp.netease.com>",
+      "messages": [],
+      "total_additions": 534,
+      "total_deletions": 5,
+      "accepted_lines": 534,
+      "overriden_lines": 0
+    }
+  }
+}
